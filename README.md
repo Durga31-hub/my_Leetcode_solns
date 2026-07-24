@@ -29,4 +29,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [0917-reverse-only-letters](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0917-reverse-only-letters) |
+## String
+|  |
+| ------- |
+| [0917-reverse-only-letters](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0917-reverse-only-letters) |
 <!---LeetCode Topics End-->
