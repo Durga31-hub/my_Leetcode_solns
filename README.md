@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0046-permutations) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
+| [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3731-find-missing-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3731-find-missing-elements) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
+| [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 ## Two Pointers
 |  |
 | ------- |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3731-find-missing-elements) |
@@ -89,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 | [3731-find-missing-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
 |  |
