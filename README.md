@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0046-permutations) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0041-first-missing-positive) |
 | [0142-linked-list-cycle-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0142-linked-list-cycle-ii) |
 | [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
