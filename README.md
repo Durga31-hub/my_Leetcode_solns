@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0046-permutations) |
+| [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
 | [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
@@ -116,10 +117,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 ## Enumeration
 |  |
