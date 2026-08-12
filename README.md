@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0062-unique-paths) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 ## Matrix
 |  |
@@ -148,4 +150,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
