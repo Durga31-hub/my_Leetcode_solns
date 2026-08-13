@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
 | [0477-total-hamming-distance](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0477-total-hamming-distance) |
 | [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Two Pointers
 |  |
 | ------- |
