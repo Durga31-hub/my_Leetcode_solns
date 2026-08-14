@@ -62,12 +62,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0142-linked-list-cycle-ii) |
 | [0917-reverse-only-letters](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0917-reverse-only-letters) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2697-lexicographically-smallest-palindrome) |
 ## String
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0013-roman-to-integer) |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
 | [0917-reverse-only-letters](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0917-reverse-only-letters) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Sorting
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2697-lexicographically-smallest-palindrome) |
 ## Stack
 |  |
 | ------- |
