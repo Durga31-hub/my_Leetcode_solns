@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
+| [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0477-total-hamming-distance](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0477-total-hamming-distance) |
 | [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0199-binary-tree-right-side-view) |
+| [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
 ## Simulation
 |  |
 | ------- |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
+| [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
 ## Matrix
 |  |
 | ------- |
@@ -211,4 +214,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0005-longest-palindromic-substring) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
