@@ -3,7 +3,10 @@ class Solution {
         for(int j=i;j<i+k;j++){
             int e=nums[j];
             if(sub.containsKey(e))sub.put(e,-1);
-            else sub.put(e,1);
+        }
+        for(int j=i;j<i+k;j++){
+            int e=nums[j];
+            if(!sub.containsKey(e))sub.put(e,1);
         }
     }
     public int largestInteger(int[] nums, int k) {
@@ -23,3 +26,4 @@ class Solution {
         return mx;
     }
 }
+
