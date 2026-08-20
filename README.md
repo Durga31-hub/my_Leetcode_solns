@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0062-unique-paths) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0477-total-hamming-distance](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0477-total-hamming-distance) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0060-permutation-sequence) |
 ## Backtracking
 |  |
 | ------- |
