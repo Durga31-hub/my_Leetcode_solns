@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0062-unique-paths) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0477-total-hamming-distance](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0477-total-hamming-distance) |
+| [0492-construct-the-rectangle](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0492-construct-the-rectangle) |
 | [0908-smallest-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0908-smallest-range-i) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3222-find-the-winning-player-in-coin-game) |
