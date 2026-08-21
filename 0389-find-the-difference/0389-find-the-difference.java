@@ -2,12 +2,9 @@ class Solution {
     public char findTheDifference(String s, String t) {
          char arr[]=s.toCharArray();
          char b[]=t.toCharArray();
-         Arrays.sort(arr);
-         Arrays.sort(b);
-         for(int i=0;i<b.length;i++){
-            if(i>=arr.length)return b[i];
-            else if(arr[i]!=b[i])return b[i];
-         }
-         return b[0];
+         char ans=0;
+         for(char i:arr)ans=(char)(ans^i);
+         for(char i:b)ans=(char)(ans^i);
+         return ans;
 }
 }
