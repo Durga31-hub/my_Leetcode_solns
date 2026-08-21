@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0062-unique-paths) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0441-arranging-coins](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0441-arranging-coins) |
 | [0477-total-hamming-distance](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0477-total-hamming-distance) |
 | [0492-construct-the-rectangle](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0492-construct-the-rectangle) |
 | [0908-smallest-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0908-smallest-range-i) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0098-validate-binary-search-tree) |
+| [0441-arranging-coins](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0441-arranging-coins) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Binary Tree
 |  |
