@@ -265,4 +265,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0052-n-queens-ii) |
+## Database
+|  |
+| ------- |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 <!---LeetCode Topics End-->
