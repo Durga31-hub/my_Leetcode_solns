@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0216-combination-sum-iii) |
 | [0228-summary-ranges](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0228-summary-ranges) |
 | [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
+| [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0477-total-hamming-distance](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0477-total-hamming-distance) |
 | [0495-teemo-attacking](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0495-teemo-attacking) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0056-merge-intervals) |
+| [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 | [0905-sort-array-by-parity](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0905-sort-array-by-parity) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Tree
 |  |
@@ -177,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0041-first-missing-positive) |
 | [0142-linked-list-cycle-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0142-linked-list-cycle-ii) |
 | [0290-word-pattern](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0290-word-pattern) |
+| [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -258,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Manacher
 |  |
@@ -293,4 +298,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1037-valid-boomerang](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1037-valid-boomerang) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
