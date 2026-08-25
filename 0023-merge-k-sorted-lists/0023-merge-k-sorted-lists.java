@@ -10,27 +10,27 @@
  */
 class Solution {
     public ListNode mergeKLists(ListNode[] lists) {
-        List<Integer> x=new ArrayList<>();
+        PriorityQueue<ListNode> pq=new PriorityQueue<>((a,b)->a.val-b.val);
+         ListNode ans=null,tail=ans;
+         if(lists.length==0)return ans;
         for(ListNode i:lists){
-            ListNode q=i;
-            while(q!=null){
-                x.add(q.val);
-                q=q.next;
+            if(i==null)continue;
+            pq.add(i);
+        }
+        while(!pq.isEmpty()){
+            ListNode q=pq.remove();
+            if(ans==null){
+                ans=q;
+                tail=q;
+            }
+            else{
+                tail.next=q;
+                tail=q;
+            }
+            if(q.next!=null){
+                pq.add(q.next);
             }
         }
-        Collections.sort(x);
-        ListNode h=null,t=h;
-        for(int i:x){
-            ListNode q=new ListNode(i);
-            if(h==null){
-                h=q;
-                t=q;
-            }
-            else{ 
-                t.next=q;
-                t=q;
-            }
-        }
-        return h;
+        return ans;
     }
 }
