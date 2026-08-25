@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0046-permutations) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0013-roman-to-integer) |
+| [0022-generate-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0022-generate-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0131-palindrome-partitioning) |
 | [0290-word-pattern](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0389-find-the-difference) |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
@@ -312,4 +315,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
