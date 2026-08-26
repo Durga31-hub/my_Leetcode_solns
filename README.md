@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3536-maximum-product-of-two-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0060-permutation-sequence) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Backtracking
 |  |
 | ------- |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0477-total-hamming-distance](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0477-total-hamming-distance) |
 | [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Two Pointers
 |  |
@@ -174,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0495-teemo-attacking) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Game Theory
 |  |
 | ------- |
