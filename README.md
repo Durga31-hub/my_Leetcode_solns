@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0908-smallest-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0908-smallest-range-i) |
 | [1037-valid-boomerang](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1037-valid-boomerang) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3304-find-the-k-th-character-in-string-game-i) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0495-teemo-attacking](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0495-teemo-attacking) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Game Theory
