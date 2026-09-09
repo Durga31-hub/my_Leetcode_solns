@@ -1,12 +1,5 @@
 class Solution {
-    /*static int max(int arr[],int s,int n){
-        int m=arr[s];
-        for(int i=s+1;i<=n;i++){
-            if(arr[i]>m)m=arr[i];
-        }
-        return m;
-    }*/
-    public int trap(int[] height) {
+      public int trap(int[] height) {
         int l=height.length;
         int lm[]=new int[l];
         int rm[]=new int[l];
