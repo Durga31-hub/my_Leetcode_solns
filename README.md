@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0053-maximum-subarray) |
 | [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
