@@ -1,25 +1,19 @@
 class Solution {
-    public void rec(int i,int len,int n,int ob,int cb,StringBuilder sb,List<String> li){
-        if(i==len){
-            if(ob==n && cb==n){
-                li.add(sb.toString());
-            }
+    public void gen(int i,int l,int ob,int cb,int n,String s,List<String> ans){
+        if(i==l){
+            ans.add(s);
             return;
         }
         if(ob<n){
-            rec(i+1,len,n,ob+1,cb,sb.append("("),li);
-            sb.deleteCharAt(sb.length()-1);
+            gen(i+1,l,ob+1,cb,n,s+"(",ans);
         }
         if(cb<ob){
-            rec(i+1,len,n,ob,cb+1,sb.append(")"),li);
-            sb.deleteCharAt(sb.length()-1);
+            gen(i+1,l,ob,cb+1,n,s+")",ans);
         }
     }
     public List<String> generateParenthesis(int n) {
-        List<String> li=new ArrayList<>();
-        StringBuilder sb=new StringBuilder();
-        int len=n*2;
-        rec(0,len,n,0,0,sb,li);
-        return li;
+        List<String> ans=new ArrayList<>();
+        gen(0,2*n,0,0,n,"",ans);
+        return ans;
     }
 }
