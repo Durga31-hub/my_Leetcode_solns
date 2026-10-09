@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0011-container-with-most-water) |
 | [0037-sudoku-solver](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0041-first-missing-positive) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0042-trapping-rain-water) |
 | [0142-linked-list-cycle-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0142-linked-list-cycle-ii) |
 | [0905-sort-array-by-parity](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0905-sort-array-by-parity) |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0011-container-with-most-water) |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0409-longest-palindrome) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
