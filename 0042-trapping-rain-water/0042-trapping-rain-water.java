@@ -1,24 +1,21 @@
 class Solution {
-      public int trap(int[] height) {
-        int l=height.length;
-        int lm[]=new int[l];
-        int rm[]=new int[l];
-        lm[0]=height[0];
-        for(int i=1;i<l;i++){
-            lm[i]=Math.max(lm[i-1],height[i]);
-        }
-        rm[l-1]=height[l-1];
-        for(int i=l-2;i>=0;i--){
-            rm[i]=Math.max(rm[i+1],height[i]);
-        }
+    public int trap(int[] h) {
+        int n=h.length;
         int s=0;
-        for(int i=0;i<l;i++){
-            int m=Math.min(lm[i],rm[i]);
-            m=m-height[i];
-             if(m>0){
-                s=s+m;
-             }
-         }
-         return s;
+        int pr[]=new int[n];
+        int nx[]=new int[n];
+        pr[0]=h[0];
+        nx[n-1]=h[n-1];
+        for(int i=1;i<n;i++){
+            pr[i]=Math.max(pr[i-1],h[i]);
+        }
+        for(int i=n-2;i>=0;i--){
+            nx[i]=Math.max(nx[i+1],h[i]);
+        }
+        for(int i=0;i<n;i++){
+            int w=Math.min(pr[i],nx[i]);
+            s+=Math.abs(h[i]-w);
+        }
+        return s;
     }
 }
