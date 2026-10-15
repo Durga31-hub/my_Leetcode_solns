@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0073-set-matrix-zeroes) |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0216-combination-sum-iii) |
 | [0228-summary-ranges](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0228-summary-ranges) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0022-generate-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [0290-word-pattern](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0073-set-matrix-zeroes) |
+| [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0142-linked-list-cycle-ii) |
 | [0290-word-pattern](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
 ## Matrix
@@ -284,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Greedy
 |  |
@@ -403,4 +408,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0459-repeated-substring-pattern) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
