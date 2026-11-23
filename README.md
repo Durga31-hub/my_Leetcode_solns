@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0500-keyboard-row) |
 | [0917-reverse-only-letters](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0917-reverse-only-letters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3090-maximum-length-substring-with-two-occurrences) |
