@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0216-combination-sum-iii) |
 | [0228-summary-ranges](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0228-summary-ranges) |
+| [0300-longest-increasing-subsequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0098-validate-binary-search-tree) |
+| [0300-longest-increasing-subsequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0300-longest-increasing-subsequence) |
 | [0441-arranging-coins](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0441-arranging-coins) |
 | [0875-koko-eating-bananas](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0875-koko-eating-bananas) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
 ## Matrix
 |  |
@@ -431,4 +434,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
