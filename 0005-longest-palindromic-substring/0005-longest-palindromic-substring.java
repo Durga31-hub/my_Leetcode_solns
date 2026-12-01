@@ -7,7 +7,7 @@ class Solution {
                 String str=s.substring(i,j+1);
                 int st=0,e=str.length()-1;
                 boolean pal=true;
-                while(st!=e && st<e){
+                while(st<e){
                     if(str.charAt(st)!=str.charAt(e)){
                         pal=false;
                         break;
