@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0216-combination-sum-iii) |
 | [0228-summary-ranges](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0228-summary-ranges) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0042-trapping-rain-water) |
 | [0142-linked-list-cycle-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0142-linked-list-cycle-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0905-sort-array-by-parity](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0917-reverse-only-letters) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2697-lexicographically-smallest-palindrome) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0098-validate-binary-search-tree) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0300-longest-increasing-subsequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0300-longest-increasing-subsequence) |
 | [0441-arranging-coins](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0441-arranging-coins) |
 | [0875-koko-eating-bananas](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0875-koko-eating-bananas) |
