@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0073-set-matrix-zeroes) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0128-longest-consecutive-sequence) |
@@ -323,12 +324,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
 ## Combinatorics
 |  |
@@ -451,4 +454,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0128-longest-consecutive-sequence) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
