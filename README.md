@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0073-set-matrix-zeroes) |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0198-house-robber) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0073-set-matrix-zeroes) |
+| [0128-longest-consecutive-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0142-linked-list-cycle-ii) |
 | [0290-word-pattern](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0290-word-pattern) |
@@ -440,4 +442,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0300-longest-increasing-subsequence) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
