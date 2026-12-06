@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0500-keyboard-row) |
 | [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [0695-max-area-of-island](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0695-max-area-of-island) |
 | [0875-koko-eating-bananas](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0875-koko-eating-bananas) |
 | [0905-sort-array-by-parity](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0905-sort-array-by-parity) |
 | [0908-smallest-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0908-smallest-range-i) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0543-diameter-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Search Tree
 |  |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0199-binary-tree-right-side-view) |
 | [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
+| [0695-max-area-of-island](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1971-find-if-path-exists-in-graph) |
 ## Simulation
 |  |
@@ -294,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0073-set-matrix-zeroes) |
+| [0695-max-area-of-island](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0695-max-area-of-island) |
 ## Enumeration
 |  |
 | ------- |
@@ -459,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0128-longest-consecutive-sequence) |
+| [0695-max-area-of-island](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1971-find-if-path-exists-in-graph) |
 ## Range Minimum/Maximum Query
 |  |
