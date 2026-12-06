@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0543-diameter-of-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0199-binary-tree-right-side-view) |
 | [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1971-find-if-path-exists-in-graph) |
 ## Simulation
 |  |
 | ------- |
@@ -457,8 +459,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0128-longest-consecutive-sequence) |
+| [1971-find-if-path-exists-in-graph](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1971-find-if-path-exists-in-graph) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0084-largest-rectangle-in-histogram) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
