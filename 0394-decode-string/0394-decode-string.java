@@ -14,7 +14,16 @@ class Solution {
                 st.pop();
                 tar.reverse();
                 StringBuilder ans=new StringBuilder();
-                int k=st.pop()-'0';
+                StringBuilder key=new StringBuilder();
+                while(!st.isEmpty() && Character.isDigit(st.peek())){
+                    key.append(st.pop());
+                }
+                key.reverse();
+                int k=0;
+                for(int l=0;l<key.length();l++){
+                    char le=key.charAt(l);
+                    k=(k*10)+(le-'0');
+                }
                 for(int j=0;j<k;j++){
                     ans.append(tar);
                 }
