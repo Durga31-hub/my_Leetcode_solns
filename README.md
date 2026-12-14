@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0022-generate-parentheses) |
+| [0076-minimum-window-substring](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0076-minimum-window-substring) |
 | [0131-palindrome-partitioning](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [0290-word-pattern](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0290-word-pattern) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0142-linked-list-cycle-ii) |
@@ -362,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0076-minimum-window-substring) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0438-find-all-anagrams-in-a-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3090-maximum-length-substring-with-two-occurrences) |
