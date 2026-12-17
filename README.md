@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0500-keyboard-row) |
 | [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -382,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0347-top-k-frequent-elements) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 ## Manacher
 |  |
 | ------- |
