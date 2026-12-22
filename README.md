@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1046-last-stone-weight) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
