@@ -1,15 +1,26 @@
 class Solution {
     public int firstMissingPositive(int[] nums) {
-        int max=nums[0];
-        HashSet<Integer> x=new HashSet<>();
-        for(int i=0;i<nums.length;i++){
-            max=Math.max(max,nums[i]);
-            x.add(nums[i]);
+        int n=nums.length,i=0;;
+        while(i<n){
+            int co=nums[i]-1;
+            if(nums[i]<=0||nums[i]>n){
+                i++;
+                continue;
+            }
+            if(nums[co]==nums[i]){
+                i++;
+            }
+            else{
+                int t=nums[i];
+                nums[i]=nums[co];
+                nums[co]=t;
+            }  
         }
-        for(int i=1;i<=max;i++){
-            if(!x.contains(i))return i;
-        }
-        if(max<=0)return 1;
-        else return max+1;
+        for(int j=0;j<n;j++){
+             if(nums[j]!=j+1){
+                return j+1;
+             }
+            }
+        return n+1;
     }
 }
