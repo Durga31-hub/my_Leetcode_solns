@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0052-n-queens-ii) |
+| [0079-word-search](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0216-combination-sum-iii) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0139-word-break) |
 | [0290-word-pattern](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0290-word-pattern) |
@@ -210,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0111-minimum-depth-of-binary-tree) |
@@ -320,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0085-maximal-rectangle) |
 | [0695-max-area-of-island](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0695-max-area-of-island) |
 ## Enumeration
