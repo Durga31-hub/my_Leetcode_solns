@@ -214,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0572-subtree-of-another-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Depth-First Search
 |  |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0572-subtree-of-another-tree) |
 | [0695-max-area-of-island](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1971-find-if-path-exists-in-graph) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2331-evaluate-boolean-binary-tree) |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0572-subtree-of-another-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -481,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0459-repeated-substring-pattern) |
+| [0572-subtree-of-another-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0572-subtree-of-another-tree) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -534,4 +538,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0239-sliding-window-maximum) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0918-maximum-sum-circular-subarray) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
