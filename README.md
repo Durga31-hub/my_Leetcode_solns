@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1037-valid-boomerang](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1046-last-stone-weight) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1248-count-number-of-nice-subarrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0492-construct-the-rectangle](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0492-construct-the-rectangle) |
 | [0908-smallest-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0908-smallest-range-i) |
 | [1037-valid-boomerang](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1037-valid-boomerang) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1248-count-number-of-nice-subarrays) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2582-pass-the-pillow](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2582-pass-the-pillow) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0992-subarrays-with-k-different-integers) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1248-count-number-of-nice-subarrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -410,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0239-sliding-window-maximum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0992-subarrays-with-k-different-integers) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1248-count-number-of-nice-subarrays) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -421,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1248-count-number-of-nice-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3904-smallest-stable-index-ii) |
 ## Counting Sort
