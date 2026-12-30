@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1248-count-number-of-nice-subarrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2150-find-all-lonely-numbers-in-the-array) |
@@ -341,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0322-coin-change) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0918-maximum-sum-circular-subarray) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 ## Matrix
 |  |
 | ------- |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0409-longest-palindrome) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -393,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0394-decode-string](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
@@ -402,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 ## Combinatorics
 |  |
 | ------- |
