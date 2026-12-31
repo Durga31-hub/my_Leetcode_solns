@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1037-valid-boomerang](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1046-last-stone-weight) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1124-longest-well-performing-interval](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1124-longest-well-performing-interval) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1248-count-number-of-nice-subarrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0645-set-mismatch) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0992-subarrays-with-k-different-integers) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1124-longest-well-performing-interval](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1124-longest-well-performing-interval) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1248-count-number-of-nice-subarrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -403,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0394-decode-string](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
+| [1124-longest-well-performing-interval](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1124-longest-well-performing-interval) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -413,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0402-remove-k-digits) |
+| [1124-longest-well-performing-interval](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1124-longest-well-performing-interval) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 ## Combinatorics
 |  |
@@ -438,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0410-split-array-largest-sum) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1124-longest-well-performing-interval](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1124-longest-well-performing-interval) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/1248-count-number-of-nice-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/3904-smallest-stable-index-ii) |
