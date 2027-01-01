@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0098-validate-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0441-arranging-coins) |
@@ -600,4 +601,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0973-k-closest-points-to-origin) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Durga31-hub/my_Leetcode_solns/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
